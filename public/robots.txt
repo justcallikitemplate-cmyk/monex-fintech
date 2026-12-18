@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://monex-app.vercel.app/sitemap.xml
